@@ -1,1 +1,2 @@
-Welcome to the automatic-cloud-backup-mysql wiki!
+# Welcome to the automatic-cloud-backup-mysql wiki!
+Please enjoy
