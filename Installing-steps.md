@@ -9,7 +9,7 @@
 
 ## add to google drive / onedrive (cooming soon), follow these step :
 1. create a google drive account
-1. download insync from http://bit.ly/insync-cloud 
+1. download insync from http://bit.ly/insync-cloud or alternate free https://liberodark.github.io/ODrive/
 1. install to your gui os
 1. change some configuration
 1. done 
