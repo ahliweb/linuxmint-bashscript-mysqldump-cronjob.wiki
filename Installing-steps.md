@@ -8,9 +8,9 @@ add to crontab, follow these step :
 1. set your crontab configuration
    then add time specific :
    as example, to run schedule execution 3 times daily please change minute and hour bellow,
-> *    `5 1 * * * /home/harapaninsani/Khanza/Update/khanza-mysql-backup.sh`
-> *    `5 9 * * * /home/harapaninsani/Khanza/Update/khanza-mysql-backup.sh`
-> *    `5 17 * * * /home/harapaninsani/Khanza/Update/khanza-mysql-backup.sh`
+   > *    `5 1 * * * /home/your-folder/khanza-mysql-backup.sh`
+   > *    `5 9 * * * /home/your-folder/khanza-mysql-backup.sh`
+   > *    `5 17 * * * /home/your-folder/khanza-mysql-backup.sh`
 1. save your crontab configuration by press ctrl + o then press enter. to exit pres ctrl + x 
 1. done
 
